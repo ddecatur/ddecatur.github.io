@@ -59,7 +59,7 @@ body {
   background-color: #FFFFFF;
   /* background-color: var(--dale-blue); */
   color: var(--text-color);
-  padding-top: 38px;
+  padding-top: 36px;
   /* border-top: 36px solid var(--accent-color); */
   /* border-top: 36px solid #FFFFFF; */
   /* line-height: 1.5; or 1.5, 1.4, etc. Adjust to your preference */
@@ -129,7 +129,7 @@ nav {
   top: 0;
   left: 0;
   right: 0;
-  height: 38px;
+  height: 36px;
   z-index: 1000;
   background-color: var(--accent-color);
   display: flex;
@@ -161,7 +161,7 @@ html {
 
 .section {
   padding: 10px 20px;
-  scroll-margin-top: 46px;
+  scroll-margin-top: 36px;
 }
 
 .container {
@@ -443,7 +443,7 @@ a:not(.button):hover {  /* mouse hover */
 
 .publication-block .publication-links .button {
   padding: 4px 14px;
-  border: 1.5px solid var(--accent-color);
+  border: none;
   transition: background-color 0.24s, color 0.24s;
 }
 

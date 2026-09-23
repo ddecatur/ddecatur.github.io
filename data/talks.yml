@@ -20,6 +20,16 @@
   slides: pdfs/slides/sgi-tutorial-texture-maps-2026.pdf
   # recording:
 
+- id: talking-papers
+  event: Talking Papers Podcast
+  title: 3D Paintbrush
+  venue: Remote
+  month: June
+  years:
+    - 2024
+  # slides:
+  recording: https://www.youtube.com/watch?v=BU8gbf0zml0
+
 - id: cohere-2024
   event: Cohere for AI - Community Talks
   title: Text-driven Localization and Local Editing of 3D Shapes

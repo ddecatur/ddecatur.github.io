@@ -2,15 +2,19 @@
 - id: cvpr
   role: reviewer
   venue: CVPR
-  years: 2024, 2025
+  years: 2024, 2025, 2026
 - id: siggraph
   role: reviewer
   venue: SIGGRAPH
-  years: 2024, 2025
+  years: 2024, 2025, 2026
 - id: siggraph-asia
   role: reviewer
   venue: SIGGRAPH Asia
-  years: 2023, 2024, 2025
+  years: 2023, 2024, 2025, 2026
+- id: tog
+  role: reviewer
+  venue: ACM Transactions on Graphics (TOG)
+  years: 2026
 - id: neurips
   role: reviewer
   venue: NeurIPS
@@ -26,11 +30,11 @@
 - id: eccv
   role: reviewer
   venue: ECCV
-  years: 2024
+  years: 2024, 2026
 - id: icml
   role: reviewer
   venue: ICML
-  years: 2025
+  years: 2025, 2026
 - id: aaai
   role: reviewer
   venue: AAAI
@@ -38,7 +42,7 @@
 - id: 3dv
   role: reviewer
   venue: 3DV
-  years: 2026
+  years: 2026, 2027
 - id: cad
   role: reviewer
   venue: Computer Aided Design
@@ -47,10 +51,10 @@
   role: reviewer
   venue: Graphical Models
   years: 2023
-# - id: graphics-replicability-stamp
-#   role: reviewer
-#   venue: Graphics Replicability Stamp Initiative
-#   years: 2023
+- id: graphics-replicability-stamp
+  role: reviewer
+  venue: Graphics Replicability Stamp Initiative
+  years: 2023
 
 # Mentor
 - role: mentor
@@ -70,10 +74,10 @@
   student: Jacob Serfaty
   project: Quad Meshing
   venue: University of Chicago
-  years: 2025 - Present
+  years: 2025 - 2026
 - role: mentor
   title: Undergraduate Student
   student: Albert Seo
   project: Texture Transfer
   venue: University of Chicago
-  years: 2024 - Present
+  years: 2024 - 2025

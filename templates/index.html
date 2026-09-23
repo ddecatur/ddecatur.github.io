@@ -53,10 +53,10 @@
                             <span class="icon"><i class="fas fa-envelope"></i></span>
                             <!-- <span>Email</span> -->
                         </a>
-                        <!-- <a class="button transparent" href="https://twitter.com/{{ data.me.twitter_username }}">
-                            <span class="icon"><i class="fab fa-twitter"></i></span>
-                            <span>X/Twitter</span>
-                        </a> -->
+                        <a class="button transparent" target="_blank" rel="noopener noreferrer" href="https://x.com/{{ data.me.x_username }}">
+                            <span class="icon"><i class="fab fa-x-twitter"></i></span>
+                            <!-- <span>X</span> -->
+                        </a>
                         <a class="button transparent" target="_blank" rel="noopener noreferrer" href="https://bsky.app/profile/{{ data.me.bluesky_username }}.bsky.social">
                             <span class="icon"><i class="fa-brands fa-bluesky"></i></span>
                             <!-- <span>bluesky</span> -->
@@ -192,14 +192,14 @@
                 <div class="talk-title">{{ talk.title }}</div>
                 <div class="talk-venue">{{ talk.venue }}{% if talk.years %} &middot; {% if talk.years|length > 1 %}{{ talk.years|min }}&ndash;{{ talk.years|max }}{% else %}{% if talk.month %}{{ talk.month }} {% endif %}{{ talk.years[0] }}{% endif %}{% endif %}</div>
                 <!-- Talk Links. -->
-                <!-- <div class="talk-links buttons field">
+                <div class="talk-links buttons field">
                     {% if talk.slides %}
                     <a class="talk-button" target="_blank" rel="noopener noreferrer" href="{{ talk.slides }}">Slides</a>
                     {% endif %}
                     {% if talk.recording %}
                     <a class="talk-button" target="_blank" rel="noopener noreferrer" href="{{ talk.recording }}">Recording</a>
                     {% endif %}
-                </div> -->
+                </div>
                 <!--/ Talk Links. -->
             </div>
             {% endfor %}

@@ -1,3 +1,8 @@
+- company: Adobe Research (London Lab)
+  title: Research Scientist Intern
+  description: Hosted by Paul Guerrero and Niloy Mitra.
+  dates: "May 2026 - Present"
+  location: London, UK
 - company: Adobe Research
   title: Research Scientist Intern
   description: Developed a method for sharing computation across denoising steps in diffusion models to enable more computationally efficient generation of image sets.

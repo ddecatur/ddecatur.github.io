@@ -1,3 +1,20 @@
+- id: crosslift
+  title: "CrossLift: Lifting Cross Fields From 2D Visual Priors"
+  venue: ArXiv, 2026
+  description: "Our method produces feature-aligned quad meshes using directions extracted from image-space guidance."
+  project_page: "https://threedle.github.io/crosslift/"
+  github: threedle/crosslift
+  arxiv: 2605.26062
+  image: crosslift_before.png
+  image_mouseover: crosslift_after.png
+  published: False
+  authors:
+    - dale
+    - jacob
+    - oded
+    - amir
+    - rana
+
 - id: bsb
   title: "Best Segmentation Buddies for Image-Shape Correspondence"
   venue: CVPR, 2026
@@ -83,6 +100,21 @@
     - rana
   awards:
     - "Highlight Paper"
+
+# - id: 3dpixbrush
+#   title: "3D PixBrush: Image-Guided Local Texture Synthesis"
+#   venue: ArXiv, 2025
+#   description: "3D PixBrush is a method for performing image-driven edits of local regions on 3D meshes."
+#   project_page: "https://arxiv.org/abs/2507.03731"
+#   arxiv: 2507.03731
+#   image: pixbrush_before.png
+#   image_mouseover: pixbrush_after.mp4
+#   published: false
+#   authors:
+#     - dale
+#     - itai
+#     - kfir
+#     - rana
 
 - id: vizextract
   title: "VizExtract: Automatic Relation Extraction from Data Visualizations"
