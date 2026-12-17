@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
+    <meta charset="utf-8">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/fontawesome.min.css">
     <link rel="stylesheet" href="css/all.min.css">
@@ -141,6 +142,95 @@
         <div class="container">
             <h2 class="title">Research</h2>
             <hr style="border: 1px solid #000">
+            
+            <div class="publication-block columns">
+                <div class="column col-1-5">
+                    <div class="publication-image publication-mousecell">
+                        
+                            
+                            <video autoplay preload playsinline class="hover-media" height="100%" loop muted width="100%">
+                                <source src="videos/aligndeformer_after.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            
+                        
+                        <img class="base-media" alt="AlignDeformer: Learning Aligned Deformation Spaces for 3D Shapes" src="/images/aligndeformer_before.png"/>
+                    </div>
+                </div>
+                <div class="column col-4-5">
+                    <h3 class="publication-title"><a href="https://threedle.github.io/aligndeformer/">AlignDeformer: Learning Aligned Deformation Spaces for 3D Shapes</a></h3>
+                    <div class="publication-authors">
+                    
+                        
+                        <span class="author-block author-me">
+                        Dale  Decatur,
+                        </span>
+                    
+                        
+                        <span class="author-block ">
+                        <a href="https://honglin-c.github.io/">Honglin  Chen</a>,
+                        </span>
+                    
+                        
+                        <span class="author-block ">
+                        <a href="https://karranpandey.github.io/">Karran  Pandey</a>,
+                        </span>
+                    
+                        
+                        <span class="author-block ">
+                        <a href="https://afruehstueck.github.io/">Anna  Frühstück</a>,
+                        </span>
+                    
+                        
+                        <span class="author-block ">
+                        <a href="https://people.cs.uchicago.edu/~ranahanocka/">Rana  Hanocka</a>,
+                        </span>
+                    
+                        
+                        <span class="author-block ">
+                        <a href="http://www0.cs.ucl.ac.uk/staff/n.mitra/index.html">Niloy J. Mitra</a>,
+                        </span>
+                    
+                        
+                        <span class="author-block ">
+                        <a href="https://paulguerrero.net/">Paul  Guerrero</a>
+                        </span>
+                    
+                    </div>
+                    
+                    <div class="publication-venue">
+                        <span>ArXiv, 2026</span>
+                        
+                    </div>
+                    <p class="publication-description">AlignDeformer learns latent deformation spaces that align across shapes, enabling feedforward deformation transfer as well as composable semantic edit sliders.</p>
+                    <!-- Publication Links. -->
+                    <div class="publication-links buttons field">
+                        <a class="button" target="_blank" rel="noopener noreferrer"
+                        href="https://threedle.github.io/aligndeformer/">
+                        <span class="icon"><i class="fas fa-globe-americas"></i></span>
+                        <span>Project Page</span>
+                        </a>
+                        <a class="button" target="_blank" rel="noopener noreferrer"
+                        href="https://arxiv.org/pdf/2612.26059.pdf">
+                        <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                        <span>PDF</span>
+                        </a>
+                        <a class="button" target="_blank" rel="noopener noreferrer"
+                        href="https://arxiv.org/abs/2612.26059">
+                        <span class="icon"><i class="ai ai-arxiv"></i></span>
+                        <span>arXiv</span>
+                        </a>
+                        
+                        <a class="button" target="_blank" rel="noopener noreferrer"
+                        href="https://github.com/threedle/aligndeformer">
+                        <span class="icon"><i class="fa fab fa-github"></i></span>
+                        <span>Code</span>
+                        </a>
+                        
+                    </div>
+                    <!--/ Publication Links. -->
+                </div>
+            </div>
             
             <div class="publication-block columns">
                 <div class="column col-1-5">
@@ -749,5 +839,15 @@
             </div>
         </div>
     </section>
+    <script>
+        document.querySelectorAll('.publication-mousecell').forEach(function (cell) {
+            var video = cell.querySelector('video.hover-media');
+            if (!video) return;
+            cell.addEventListener('mouseenter', function () {
+                video.currentTime = 0;
+                video.play();
+            });
+        });
+    </script>
 </body>
 </html>

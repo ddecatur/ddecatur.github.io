@@ -1,3 +1,22 @@
+- id: aligndeformer
+  title: "AlignDeformer: Learning Aligned Deformation Spaces for 3D Shapes"
+  venue: ArXiv, 2026
+  description: "AlignDeformer learns latent deformation spaces that align across shapes, enabling feedforward deformation transfer as well as composable semantic edit sliders."
+  project_page: "https://threedle.github.io/aligndeformer/"
+  github: threedle/aligndeformer
+  arxiv: 2612.26059
+  image: aligndeformer_before.png
+  image_mouseover: aligndeformer_after.mp4
+  published: False
+  authors:
+    - dale
+    - honglin
+    - karran
+    - anna
+    - rana
+    - niloy
+    - paul
+
 - id: crosslift
   title: "CrossLift: Lifting Cross Fields From 2D Visual Priors"
   venue: ArXiv, 2026

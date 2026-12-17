@@ -59,3 +59,24 @@ amir:
   first_name: Amir
   last_name: Vaxman
   website: https://avaxman.github.io/
+honglin:
+  first_name: Honglin
+  last_name: Chen
+  website: https://honglin-c.github.io/
+karran:
+  first_name: Karran
+  last_name: Pandey
+  website: https://karranpandey.github.io/
+anna:
+  first_name: Anna
+  last_name: Frühstück
+  website: https://afruehstueck.github.io/
+niloy:
+  first_name: Niloy
+  middle_name: J.
+  last_name: Mitra
+  website: http://www0.cs.ucl.ac.uk/staff/n.mitra/index.html
+paul:
+  first_name: Paul
+  last_name: Guerrero
+  website: https://paulguerrero.net/

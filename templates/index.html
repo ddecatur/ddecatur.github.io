@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
+    <meta charset="utf-8">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/fontawesome.min.css">
     <link rel="stylesheet" href="css/all.min.css">
@@ -221,5 +222,15 @@
             </div>
         </div>
     </section>
+    <script>
+        document.querySelectorAll('.publication-mousecell').forEach(function (cell) {
+            var video = cell.querySelector('video.hover-media');
+            if (!video) return;
+            cell.addEventListener('mouseenter', function () {
+                video.currentTime = 0;
+                video.play();
+            });
+        });
+    </script>
 </body>
 </html>
